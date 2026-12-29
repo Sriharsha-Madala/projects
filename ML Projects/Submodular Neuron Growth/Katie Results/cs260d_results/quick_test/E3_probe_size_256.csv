@@ -1,0 +1,3 @@
+method,seed,dataset,target_frac,final_widths,val_acc,params,infer_flops,train_flops,epochs,train_time_s,selection_time_s,total_time_s,member,gpu,nb_version,probe_size,mean_max_abs_corr,eff_rank_frac
+fl_sim_wcond_grad,0,synthetic_rgb,0.1,"[1, 1, 2, 2, 3, 3, 6, 6]",0.10546875,20738,2520320,19263651840,3,0.2235358029999474,0.0964963219999504,0.3200321249998978,Katie Moses,NVIDIA L4,2026-12-03c,256,0.2362293731421232,0.9074543863534928
+fl_sim_wcond_grad,1,synthetic_rgb,0.1,"[1, 1, 2, 2, 3, 3, 6, 6]",0.125,20738,2520320,19263651840,3,0.22079775400004564,0.08981045899997753,0.31060821300002317,Katie Moses,NVIDIA L4,2026-12-03c,256,0.2098919777199626,0.9583773389458656

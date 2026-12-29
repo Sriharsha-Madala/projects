@@ -1,0 +1,5 @@
+dataset,target_frac,method,n_seeds,acc,acc_std,err,gain_vs_dense_pts,gain_std,wins_vs_dense,drop_vs_ref_pts,err_ratio_vs_ref,pass_err_ratio,pass_acc_drop
+synthetic,0.2,dense,1,0.1094,,0.8906,0.0,,,-0.1953,0.9978,True,True
+synthetic,0.2,random,1,0.0938,,0.9062,-1.5625,,0/1,1.3672,1.0153,True,False
+synthetic,0.5,dense,1,0.0938,,0.9062,0.0,,,1.3672,1.0153,True,False
+synthetic,1.0,reference,1,0.1074,,0.8926,,,,0.0,1.0,True,True

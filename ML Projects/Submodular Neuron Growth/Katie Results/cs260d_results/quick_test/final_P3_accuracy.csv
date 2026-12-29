@@ -1,0 +1,9 @@
+dataset,target_frac,method,n_seeds,acc,acc_std,err,gain_vs_dense_pts,gain_std,wins_vs_dense,drop_vs_ref_pts,err_ratio_vs_ref,pass_err_ratio,pass_acc_drop
+synthetic,0.2,dense,1,0.123,,0.877,0.0,,,-1.5625,0.9825,True,True
+synthetic,0.2,fl_sim_grad+fl_sim_grad,1,0.1211,,0.8789,-0.1953,,0/1,-1.3672,0.9847,True,True
+synthetic,0.2,coverage_grad+random,1,0.1172,,0.8828,-0.5859,,0/1,-0.9766,0.9891,True,True
+synthetic,0.2,fl_sim_grad+random,1,0.1133,,0.8867,-0.9766,,0/1,-0.5859,0.9934,True,True
+synthetic,0.2,coverage_grad+coverage_grad,1,0.1055,,0.8945,-1.7578,,0/1,0.1953,1.0022,True,True
+synthetic,0.2,random,1,0.0957,,0.9043,-2.7344,,0/1,1.1719,1.0131,True,False
+synthetic,0.2,fl_sim_grad,1,0.0918,,0.9082,-3.125,,0/1,1.5625,1.0175,True,False
+synthetic,0.2,coverage_grad,1,0.0781,,0.9219,-4.4922,,0/1,2.9297,1.0328,True,False

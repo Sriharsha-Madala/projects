@@ -1,0 +1,5 @@
+method,seed,dataset,target_frac,final_widths,val_acc,params,infer_flops,train_flops,epochs,train_time_s,selection_time_s,total_time_s,member,gpu,nb_version
+reference,0,synthetic,1.0,"[8, 8, 16, 16, 32, 32, 64, 64]",0.14453125,176258,14343680,132191354880,3,0.460309857000027,0.0,0.460309857000027,Katie Moses,NVIDIA L4,2026-12-03c
+dense,0,synthetic,0.5,"[4, 4, 8, 8, 16, 16, 32, 32]",0.125,90194,7311872,67386212352,3,0.2240885229999776,0.0,0.2240885229999776,Katie Moses,NVIDIA L4,2026-12-03c
+dense,0,synthetic,0.2,"[2, 2, 3, 3, 6, 6, 13, 13]",0.11328125,38570,3207296,29558439936,3,0.22207314300004555,0.0,0.22207314300004555,Katie Moses,NVIDIA L4,2026-12-03c
+random,0,synthetic,0.2,"[2, 2, 3, 3, 6, 6, 13, 13]",0.11328125,38570,3207296,20169621504,3,0.23680530800004362,0.06528369799997336,0.302089006000017,Katie Moses,NVIDIA L4,2026-12-03c
